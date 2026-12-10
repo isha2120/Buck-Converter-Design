@@ -3,8 +3,8 @@
 🗃️ 48 V to 12 V synchronous buck converter in CCM with bootstrap gate drive and Type III compensation | TINA-TI<br>
 📌 EE 299 Project Course, Prof. Madhav Pathak, IIT Gandhinagar<br>
 🗓️ Jan '26 – Apr '26<br>
-🖼️ [Poster (PNG)](docs/Poster.png) for the final closed-loop design, its formulae and all results<br>
-📊 [Mid-semester slides (PDF)](docs/Midsem_Slides.pdf) for the open-loop design, the four topologies simulated on the way and the bootstrap sizing
+🖼️ [Poster](docs/Closed_loop_Buck_Converter.pdf) for the final closed-loop design, its formulae and all results<br>
+📊 [Mid-semester slides](docs/Midsem_Slides.pdf) for the open-loop design, the four topologies simulated on the way and the bootstrap sizing
 
 Done by Ineesha Sankar and Anuj Choithani; all design and simulation were done jointly.
 
